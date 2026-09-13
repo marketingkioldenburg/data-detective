@@ -1,0 +1,50 @@
+{
+  "meta": {
+    "name": "Pagebridge Branch weekly visits",
+    "place": "Rivertown (fictional)",
+    "unit": "visits",
+    "weeks": 8
+  },
+  "series": [
+    {
+      "week": 1,
+      "label": "W1",
+      "visits": 142
+    },
+    {
+      "week": 2,
+      "label": "W2",
+      "visits": 145
+    },
+    {
+      "week": 3,
+      "label": "W3",
+      "visits": 148
+    },
+    {
+      "week": 4,
+      "label": "W4",
+      "visits": 151
+    },
+    {
+      "week": 5,
+      "label": "W5",
+      "visits": 149
+    },
+    {
+      "week": 6,
+      "label": "W6",
+      "visits": 152
+    },
+    {
+      "week": 7,
+      "label": "W7",
+      "visits": 155
+    },
+    {
+      "week": 8,
+      "label": "W8",
+      "visits": 158
+    }
+  ]
+}

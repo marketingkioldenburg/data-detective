@@ -1,0 +1,44 @@
+{
+  "title": "Data Detective — Synthetic Data Dictionary & Provenance",
+  "version": "1.0.0",
+  "generated": "2026-09-13",
+  "note": "All datasets are fictional and synthetic. No real persons, schools, or municipalities are represented. Labels exist only for classroom storytelling.",
+  "datasets": [
+    {
+      "id": "rivertown-library",
+      "file": "graph-series.json",
+      "description": "Weekly visitor counts at the fictional Pagebridge Branch library in Rivertown.",
+      "fields": [
+        {"name": "week", "type": "integer", "description": "Week index 1–8 within the fictional spring term"},
+        {"name": "label", "type": "string", "description": "Human-readable week label (e.g. W1)"},
+        {"name": "visits", "type": "integer", "description": "Counted visits that week (synthetic integer)"}
+      ],
+      "provenance": "Hand-authored integers chosen so a truncated y-axis exaggerates a modest upward drift. Not sampled from a real library system."
+    },
+    {
+      "id": "summit-high-population",
+      "file": "population.json",
+      "description": "Roster-like synthetic population of Summit High (fictional) students used for sampling labs.",
+      "fields": [
+        {"name": "id", "type": "string", "description": "Synthetic student id (S0001…)"},
+        {"name": "grade", "type": "integer", "description": "Grade level 9–12"},
+        {"name": "robotics_interest", "type": "boolean", "description": "Whether the student reports interest in the robotics club"},
+        {"name": "commute", "type": "string", "enum": ["walk", "bus", "car"], "description": "Primary commute mode"}
+      ],
+      "provenance": "Generated deterministically with a documented Mulberry32 seed (seed=42) inside js/data.js / regenerate script. Interest rates differ by grade so venue-based sampling is biased."
+    },
+    {
+      "id": "northbay-beach",
+      "file": "correlation.json",
+      "description": "Daily scoops sold and beach safety incidents across fictional Northbay coastal days, with temperature bands.",
+      "fields": [
+        {"name": "day", "type": "integer", "description": "Day index"},
+        {"name": "temp_c", "type": "number", "description": "Average daytime temperature °C"},
+        {"name": "temp_band", "type": "string", "enum": ["cool", "mild", "hot"], "description": "Temperature stratum"},
+        {"name": "ice_cream_scoops", "type": "integer", "description": "Scoops sold at Northbay Soft-Serve (fictional)"},
+        {"name": "safety_incidents", "type": "integer", "description": "Logged beach safety incidents (minor + major, fictional)"}
+      ],
+      "provenance": "Synthetic points constructed so ice cream and incidents both rise with temperature. Within a temp band the association weakens — illustrating a third-variable / confounding pattern for classroom discussion (not a claim about real beaches)."
+    }
+  ]
+}

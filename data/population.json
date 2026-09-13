@@ -1,0 +1,6029 @@
+{
+  "meta": {
+    "name": "Summit High synthetic roster",
+    "n": 1000,
+    "seed": 42,
+    "overall_robotics_pct": 20.8,
+    "by_grade": {
+      "9": {
+        "n": 250,
+        "robotics_pct": 7.2
+      },
+      "10": {
+        "n": 250,
+        "robotics_pct": 11.2
+      },
+      "11": {
+        "n": 250,
+        "robotics_pct": 30
+      },
+      "12": {
+        "n": 250,
+        "robotics_pct": 34.8
+      }
+    },
+    "note": "Fictional. Venue sampling at a robotics fair over-represents interested students."
+  },
+  "people": [
+    {
+      "id": "S0001",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0002",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0003",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0004",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0005",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0006",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0007",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0008",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0009",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0010",
+      "grade": 9,
+      "robotics_interest": true,
+      "commute": "bus"
+    },
+    {
+      "id": "S0011",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0012",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0013",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0014",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0015",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0016",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0017",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0018",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0019",
+      "grade": 9,
+      "robotics_interest": true,
+      "commute": "walk"
+    },
+    {
+      "id": "S0020",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0021",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0022",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0023",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0024",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0025",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0026",
+      "grade": 9,
+      "robotics_interest": true,
+      "commute": "bus"
+    },
+    {
+      "id": "S0027",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0028",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0029",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0030",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0031",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0032",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0033",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0034",
+      "grade": 9,
+      "robotics_interest": true,
+      "commute": "bus"
+    },
+    {
+      "id": "S0035",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0036",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0037",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0038",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0039",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0040",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0041",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0042",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0043",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0044",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0045",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0046",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0047",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0048",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0049",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0050",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0051",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0052",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0053",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0054",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0055",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0056",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0057",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0058",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0059",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0060",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0061",
+      "grade": 9,
+      "robotics_interest": true,
+      "commute": "bus"
+    },
+    {
+      "id": "S0062",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0063",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0064",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0065",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0066",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0067",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0068",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0069",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0070",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0071",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0072",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0073",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0074",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0075",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0076",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0077",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0078",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0079",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0080",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0081",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0082",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0083",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0084",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0085",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0086",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0087",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0088",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0089",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0090",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0091",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0092",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0093",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0094",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0095",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0096",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0097",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0098",
+      "grade": 9,
+      "robotics_interest": true,
+      "commute": "walk"
+    },
+    {
+      "id": "S0099",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0100",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0101",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0102",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0103",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0104",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0105",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0106",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0107",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0108",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0109",
+      "grade": 9,
+      "robotics_interest": true,
+      "commute": "walk"
+    },
+    {
+      "id": "S0110",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0111",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0112",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0113",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0114",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0115",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0116",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0117",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0118",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0119",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0120",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0121",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0122",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0123",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0124",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0125",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0126",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0127",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0128",
+      "grade": 9,
+      "robotics_interest": true,
+      "commute": "car"
+    },
+    {
+      "id": "S0129",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0130",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0131",
+      "grade": 9,
+      "robotics_interest": true,
+      "commute": "bus"
+    },
+    {
+      "id": "S0132",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0133",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0134",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0135",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0136",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0137",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0138",
+      "grade": 9,
+      "robotics_interest": true,
+      "commute": "walk"
+    },
+    {
+      "id": "S0139",
+      "grade": 9,
+      "robotics_interest": true,
+      "commute": "walk"
+    },
+    {
+      "id": "S0140",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0141",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0142",
+      "grade": 9,
+      "robotics_interest": true,
+      "commute": "bus"
+    },
+    {
+      "id": "S0143",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0144",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0145",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0146",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0147",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0148",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0149",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0150",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0151",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0152",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0153",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0154",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0155",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0156",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0157",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0158",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0159",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0160",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0161",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0162",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0163",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0164",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0165",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0166",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0167",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0168",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0169",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0170",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0171",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0172",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0173",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0174",
+      "grade": 9,
+      "robotics_interest": true,
+      "commute": "walk"
+    },
+    {
+      "id": "S0175",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0176",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0177",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0178",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0179",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0180",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0181",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0182",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0183",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0184",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0185",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0186",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0187",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0188",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0189",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0190",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0191",
+      "grade": 9,
+      "robotics_interest": true,
+      "commute": "walk"
+    },
+    {
+      "id": "S0192",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0193",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0194",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0195",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0196",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0197",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0198",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0199",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0200",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0201",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0202",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0203",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0204",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0205",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0206",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0207",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0208",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0209",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0210",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0211",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0212",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0213",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0214",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0215",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0216",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0217",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0218",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0219",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0220",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0221",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0222",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0223",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0224",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0225",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0226",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0227",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0228",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0229",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0230",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0231",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0232",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0233",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0234",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0235",
+      "grade": 9,
+      "robotics_interest": true,
+      "commute": "bus"
+    },
+    {
+      "id": "S0236",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0237",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0238",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0239",
+      "grade": 9,
+      "robotics_interest": true,
+      "commute": "bus"
+    },
+    {
+      "id": "S0240",
+      "grade": 9,
+      "robotics_interest": true,
+      "commute": "bus"
+    },
+    {
+      "id": "S0241",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0242",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0243",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0244",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0245",
+      "grade": 9,
+      "robotics_interest": true,
+      "commute": "bus"
+    },
+    {
+      "id": "S0246",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0247",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0248",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0249",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0250",
+      "grade": 9,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0251",
+      "grade": 10,
+      "robotics_interest": true,
+      "commute": "car"
+    },
+    {
+      "id": "S0252",
+      "grade": 10,
+      "robotics_interest": true,
+      "commute": "bus"
+    },
+    {
+      "id": "S0253",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0254",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0255",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0256",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0257",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0258",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0259",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0260",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0261",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0262",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0263",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0264",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0265",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0266",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0267",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0268",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0269",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0270",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0271",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0272",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0273",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0274",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0275",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0276",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0277",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0278",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0279",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0280",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0281",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0282",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0283",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0284",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0285",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0286",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0287",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0288",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0289",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0290",
+      "grade": 10,
+      "robotics_interest": true,
+      "commute": "walk"
+    },
+    {
+      "id": "S0291",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0292",
+      "grade": 10,
+      "robotics_interest": true,
+      "commute": "bus"
+    },
+    {
+      "id": "S0293",
+      "grade": 10,
+      "robotics_interest": true,
+      "commute": "bus"
+    },
+    {
+      "id": "S0294",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0295",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0296",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0297",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0298",
+      "grade": 10,
+      "robotics_interest": true,
+      "commute": "bus"
+    },
+    {
+      "id": "S0299",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0300",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0301",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0302",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0303",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0304",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0305",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0306",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0307",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0308",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0309",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0310",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0311",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0312",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0313",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0314",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0315",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0316",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0317",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0318",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0319",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0320",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0321",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0322",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0323",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0324",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0325",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0326",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0327",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0328",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0329",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0330",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0331",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0332",
+      "grade": 10,
+      "robotics_interest": true,
+      "commute": "bus"
+    },
+    {
+      "id": "S0333",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0334",
+      "grade": 10,
+      "robotics_interest": true,
+      "commute": "walk"
+    },
+    {
+      "id": "S0335",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0336",
+      "grade": 10,
+      "robotics_interest": true,
+      "commute": "bus"
+    },
+    {
+      "id": "S0337",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0338",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0339",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0340",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0341",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0342",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0343",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0344",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0345",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0346",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0347",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0348",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0349",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0350",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0351",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0352",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0353",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0354",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0355",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0356",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0357",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0358",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0359",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0360",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0361",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0362",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0363",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0364",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0365",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0366",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0367",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0368",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0369",
+      "grade": 10,
+      "robotics_interest": true,
+      "commute": "walk"
+    },
+    {
+      "id": "S0370",
+      "grade": 10,
+      "robotics_interest": true,
+      "commute": "walk"
+    },
+    {
+      "id": "S0371",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0372",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0373",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0374",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0375",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0376",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0377",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0378",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0379",
+      "grade": 10,
+      "robotics_interest": true,
+      "commute": "car"
+    },
+    {
+      "id": "S0380",
+      "grade": 10,
+      "robotics_interest": true,
+      "commute": "car"
+    },
+    {
+      "id": "S0381",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0382",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0383",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0384",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0385",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0386",
+      "grade": 10,
+      "robotics_interest": true,
+      "commute": "bus"
+    },
+    {
+      "id": "S0387",
+      "grade": 10,
+      "robotics_interest": true,
+      "commute": "bus"
+    },
+    {
+      "id": "S0388",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0389",
+      "grade": 10,
+      "robotics_interest": true,
+      "commute": "car"
+    },
+    {
+      "id": "S0390",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0391",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0392",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0393",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0394",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0395",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0396",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0397",
+      "grade": 10,
+      "robotics_interest": true,
+      "commute": "car"
+    },
+    {
+      "id": "S0398",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0399",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0400",
+      "grade": 10,
+      "robotics_interest": true,
+      "commute": "car"
+    },
+    {
+      "id": "S0401",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0402",
+      "grade": 10,
+      "robotics_interest": true,
+      "commute": "bus"
+    },
+    {
+      "id": "S0403",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0404",
+      "grade": 10,
+      "robotics_interest": true,
+      "commute": "car"
+    },
+    {
+      "id": "S0405",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0406",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0407",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0408",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0409",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0410",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0411",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0412",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0413",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0414",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0415",
+      "grade": 10,
+      "robotics_interest": true,
+      "commute": "bus"
+    },
+    {
+      "id": "S0416",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0417",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0418",
+      "grade": 10,
+      "robotics_interest": true,
+      "commute": "car"
+    },
+    {
+      "id": "S0419",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0420",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0421",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0422",
+      "grade": 10,
+      "robotics_interest": true,
+      "commute": "car"
+    },
+    {
+      "id": "S0423",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0424",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0425",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0426",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0427",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0428",
+      "grade": 10,
+      "robotics_interest": true,
+      "commute": "bus"
+    },
+    {
+      "id": "S0429",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0430",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0431",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0432",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0433",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0434",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0435",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0436",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0437",
+      "grade": 10,
+      "robotics_interest": true,
+      "commute": "bus"
+    },
+    {
+      "id": "S0438",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0439",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0440",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0441",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0442",
+      "grade": 10,
+      "robotics_interest": true,
+      "commute": "car"
+    },
+    {
+      "id": "S0443",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0444",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0445",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0446",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0447",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0448",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0449",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0450",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0451",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0452",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0453",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0454",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0455",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0456",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0457",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0458",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0459",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0460",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0461",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0462",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0463",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0464",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0465",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0466",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0467",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0468",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0469",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0470",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0471",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0472",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0473",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0474",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0475",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0476",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0477",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0478",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0479",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0480",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0481",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0482",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0483",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0484",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0485",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0486",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0487",
+      "grade": 10,
+      "robotics_interest": true,
+      "commute": "car"
+    },
+    {
+      "id": "S0488",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0489",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0490",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0491",
+      "grade": 10,
+      "robotics_interest": true,
+      "commute": "walk"
+    },
+    {
+      "id": "S0492",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0493",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0494",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0495",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0496",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0497",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0498",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0499",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0500",
+      "grade": 10,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0501",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0502",
+      "grade": 11,
+      "robotics_interest": true,
+      "commute": "bus"
+    },
+    {
+      "id": "S0503",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0504",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0505",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0506",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0507",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0508",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0509",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0510",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0511",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0512",
+      "grade": 11,
+      "robotics_interest": true,
+      "commute": "walk"
+    },
+    {
+      "id": "S0513",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0514",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0515",
+      "grade": 11,
+      "robotics_interest": true,
+      "commute": "car"
+    },
+    {
+      "id": "S0516",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0517",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0518",
+      "grade": 11,
+      "robotics_interest": true,
+      "commute": "walk"
+    },
+    {
+      "id": "S0519",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0520",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0521",
+      "grade": 11,
+      "robotics_interest": true,
+      "commute": "bus"
+    },
+    {
+      "id": "S0522",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0523",
+      "grade": 11,
+      "robotics_interest": true,
+      "commute": "bus"
+    },
+    {
+      "id": "S0524",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0525",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0526",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0527",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0528",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0529",
+      "grade": 11,
+      "robotics_interest": true,
+      "commute": "walk"
+    },
+    {
+      "id": "S0530",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0531",
+      "grade": 11,
+      "robotics_interest": true,
+      "commute": "car"
+    },
+    {
+      "id": "S0532",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0533",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0534",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0535",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0536",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0537",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0538",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0539",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0540",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0541",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0542",
+      "grade": 11,
+      "robotics_interest": true,
+      "commute": "bus"
+    },
+    {
+      "id": "S0543",
+      "grade": 11,
+      "robotics_interest": true,
+      "commute": "car"
+    },
+    {
+      "id": "S0544",
+      "grade": 11,
+      "robotics_interest": true,
+      "commute": "car"
+    },
+    {
+      "id": "S0545",
+      "grade": 11,
+      "robotics_interest": true,
+      "commute": "car"
+    },
+    {
+      "id": "S0546",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0547",
+      "grade": 11,
+      "robotics_interest": true,
+      "commute": "walk"
+    },
+    {
+      "id": "S0548",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0549",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0550",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0551",
+      "grade": 11,
+      "robotics_interest": true,
+      "commute": "bus"
+    },
+    {
+      "id": "S0552",
+      "grade": 11,
+      "robotics_interest": true,
+      "commute": "bus"
+    },
+    {
+      "id": "S0553",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0554",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0555",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0556",
+      "grade": 11,
+      "robotics_interest": true,
+      "commute": "bus"
+    },
+    {
+      "id": "S0557",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0558",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0559",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0560",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0561",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0562",
+      "grade": 11,
+      "robotics_interest": true,
+      "commute": "walk"
+    },
+    {
+      "id": "S0563",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0564",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0565",
+      "grade": 11,
+      "robotics_interest": true,
+      "commute": "walk"
+    },
+    {
+      "id": "S0566",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0567",
+      "grade": 11,
+      "robotics_interest": true,
+      "commute": "car"
+    },
+    {
+      "id": "S0568",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0569",
+      "grade": 11,
+      "robotics_interest": true,
+      "commute": "walk"
+    },
+    {
+      "id": "S0570",
+      "grade": 11,
+      "robotics_interest": true,
+      "commute": "bus"
+    },
+    {
+      "id": "S0571",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0572",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0573",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0574",
+      "grade": 11,
+      "robotics_interest": true,
+      "commute": "bus"
+    },
+    {
+      "id": "S0575",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0576",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0577",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0578",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0579",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0580",
+      "grade": 11,
+      "robotics_interest": true,
+      "commute": "bus"
+    },
+    {
+      "id": "S0581",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0582",
+      "grade": 11,
+      "robotics_interest": true,
+      "commute": "walk"
+    },
+    {
+      "id": "S0583",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0584",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0585",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0586",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0587",
+      "grade": 11,
+      "robotics_interest": true,
+      "commute": "walk"
+    },
+    {
+      "id": "S0588",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0589",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0590",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0591",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0592",
+      "grade": 11,
+      "robotics_interest": true,
+      "commute": "car"
+    },
+    {
+      "id": "S0593",
+      "grade": 11,
+      "robotics_interest": true,
+      "commute": "car"
+    },
+    {
+      "id": "S0594",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0595",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0596",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0597",
+      "grade": 11,
+      "robotics_interest": true,
+      "commute": "bus"
+    },
+    {
+      "id": "S0598",
+      "grade": 11,
+      "robotics_interest": true,
+      "commute": "bus"
+    },
+    {
+      "id": "S0599",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0600",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0601",
+      "grade": 11,
+      "robotics_interest": true,
+      "commute": "bus"
+    },
+    {
+      "id": "S0602",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0603",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0604",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0605",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0606",
+      "grade": 11,
+      "robotics_interest": true,
+      "commute": "bus"
+    },
+    {
+      "id": "S0607",
+      "grade": 11,
+      "robotics_interest": true,
+      "commute": "walk"
+    },
+    {
+      "id": "S0608",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0609",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0610",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0611",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0612",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0613",
+      "grade": 11,
+      "robotics_interest": true,
+      "commute": "car"
+    },
+    {
+      "id": "S0614",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0615",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0616",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0617",
+      "grade": 11,
+      "robotics_interest": true,
+      "commute": "walk"
+    },
+    {
+      "id": "S0618",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0619",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0620",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0621",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0622",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0623",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0624",
+      "grade": 11,
+      "robotics_interest": true,
+      "commute": "bus"
+    },
+    {
+      "id": "S0625",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0626",
+      "grade": 11,
+      "robotics_interest": true,
+      "commute": "walk"
+    },
+    {
+      "id": "S0627",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0628",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0629",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0630",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0631",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0632",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0633",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0634",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0635",
+      "grade": 11,
+      "robotics_interest": true,
+      "commute": "bus"
+    },
+    {
+      "id": "S0636",
+      "grade": 11,
+      "robotics_interest": true,
+      "commute": "car"
+    },
+    {
+      "id": "S0637",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0638",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0639",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0640",
+      "grade": 11,
+      "robotics_interest": true,
+      "commute": "walk"
+    },
+    {
+      "id": "S0641",
+      "grade": 11,
+      "robotics_interest": true,
+      "commute": "car"
+    },
+    {
+      "id": "S0642",
+      "grade": 11,
+      "robotics_interest": true,
+      "commute": "walk"
+    },
+    {
+      "id": "S0643",
+      "grade": 11,
+      "robotics_interest": true,
+      "commute": "bus"
+    },
+    {
+      "id": "S0644",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0645",
+      "grade": 11,
+      "robotics_interest": true,
+      "commute": "car"
+    },
+    {
+      "id": "S0646",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0647",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0648",
+      "grade": 11,
+      "robotics_interest": true,
+      "commute": "car"
+    },
+    {
+      "id": "S0649",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0650",
+      "grade": 11,
+      "robotics_interest": true,
+      "commute": "walk"
+    },
+    {
+      "id": "S0651",
+      "grade": 11,
+      "robotics_interest": true,
+      "commute": "walk"
+    },
+    {
+      "id": "S0652",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0653",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0654",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0655",
+      "grade": 11,
+      "robotics_interest": true,
+      "commute": "walk"
+    },
+    {
+      "id": "S0656",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0657",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0658",
+      "grade": 11,
+      "robotics_interest": true,
+      "commute": "car"
+    },
+    {
+      "id": "S0659",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0660",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0661",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0662",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0663",
+      "grade": 11,
+      "robotics_interest": true,
+      "commute": "car"
+    },
+    {
+      "id": "S0664",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0665",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0666",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0667",
+      "grade": 11,
+      "robotics_interest": true,
+      "commute": "car"
+    },
+    {
+      "id": "S0668",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0669",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0670",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0671",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0672",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0673",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0674",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0675",
+      "grade": 11,
+      "robotics_interest": true,
+      "commute": "walk"
+    },
+    {
+      "id": "S0676",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0677",
+      "grade": 11,
+      "robotics_interest": true,
+      "commute": "car"
+    },
+    {
+      "id": "S0678",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0679",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0680",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0681",
+      "grade": 11,
+      "robotics_interest": true,
+      "commute": "car"
+    },
+    {
+      "id": "S0682",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0683",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0684",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0685",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0686",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0687",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0688",
+      "grade": 11,
+      "robotics_interest": true,
+      "commute": "walk"
+    },
+    {
+      "id": "S0689",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0690",
+      "grade": 11,
+      "robotics_interest": true,
+      "commute": "walk"
+    },
+    {
+      "id": "S0691",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0692",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0693",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0694",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0695",
+      "grade": 11,
+      "robotics_interest": true,
+      "commute": "bus"
+    },
+    {
+      "id": "S0696",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0697",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0698",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0699",
+      "grade": 11,
+      "robotics_interest": true,
+      "commute": "car"
+    },
+    {
+      "id": "S0700",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0701",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0702",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0703",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0704",
+      "grade": 11,
+      "robotics_interest": true,
+      "commute": "bus"
+    },
+    {
+      "id": "S0705",
+      "grade": 11,
+      "robotics_interest": true,
+      "commute": "car"
+    },
+    {
+      "id": "S0706",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0707",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0708",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0709",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0710",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0711",
+      "grade": 11,
+      "robotics_interest": true,
+      "commute": "bus"
+    },
+    {
+      "id": "S0712",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0713",
+      "grade": 11,
+      "robotics_interest": true,
+      "commute": "walk"
+    },
+    {
+      "id": "S0714",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0715",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0716",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0717",
+      "grade": 11,
+      "robotics_interest": true,
+      "commute": "bus"
+    },
+    {
+      "id": "S0718",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0719",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0720",
+      "grade": 11,
+      "robotics_interest": true,
+      "commute": "walk"
+    },
+    {
+      "id": "S0721",
+      "grade": 11,
+      "robotics_interest": true,
+      "commute": "car"
+    },
+    {
+      "id": "S0722",
+      "grade": 11,
+      "robotics_interest": true,
+      "commute": "bus"
+    },
+    {
+      "id": "S0723",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0724",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0725",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0726",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0727",
+      "grade": 11,
+      "robotics_interest": true,
+      "commute": "car"
+    },
+    {
+      "id": "S0728",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0729",
+      "grade": 11,
+      "robotics_interest": true,
+      "commute": "walk"
+    },
+    {
+      "id": "S0730",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0731",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0732",
+      "grade": 11,
+      "robotics_interest": true,
+      "commute": "bus"
+    },
+    {
+      "id": "S0733",
+      "grade": 11,
+      "robotics_interest": true,
+      "commute": "car"
+    },
+    {
+      "id": "S0734",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0735",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0736",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0737",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0738",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0739",
+      "grade": 11,
+      "robotics_interest": true,
+      "commute": "bus"
+    },
+    {
+      "id": "S0740",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0741",
+      "grade": 11,
+      "robotics_interest": true,
+      "commute": "car"
+    },
+    {
+      "id": "S0742",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0743",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0744",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0745",
+      "grade": 11,
+      "robotics_interest": true,
+      "commute": "car"
+    },
+    {
+      "id": "S0746",
+      "grade": 11,
+      "robotics_interest": true,
+      "commute": "car"
+    },
+    {
+      "id": "S0747",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0748",
+      "grade": 11,
+      "robotics_interest": true,
+      "commute": "car"
+    },
+    {
+      "id": "S0749",
+      "grade": 11,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0750",
+      "grade": 11,
+      "robotics_interest": true,
+      "commute": "car"
+    },
+    {
+      "id": "S0751",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0752",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0753",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0754",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0755",
+      "grade": 12,
+      "robotics_interest": true,
+      "commute": "car"
+    },
+    {
+      "id": "S0756",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0757",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0758",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0759",
+      "grade": 12,
+      "robotics_interest": true,
+      "commute": "car"
+    },
+    {
+      "id": "S0760",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0761",
+      "grade": 12,
+      "robotics_interest": true,
+      "commute": "car"
+    },
+    {
+      "id": "S0762",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0763",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0764",
+      "grade": 12,
+      "robotics_interest": true,
+      "commute": "car"
+    },
+    {
+      "id": "S0765",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0766",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0767",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0768",
+      "grade": 12,
+      "robotics_interest": true,
+      "commute": "car"
+    },
+    {
+      "id": "S0769",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0770",
+      "grade": 12,
+      "robotics_interest": true,
+      "commute": "walk"
+    },
+    {
+      "id": "S0771",
+      "grade": 12,
+      "robotics_interest": true,
+      "commute": "bus"
+    },
+    {
+      "id": "S0772",
+      "grade": 12,
+      "robotics_interest": true,
+      "commute": "bus"
+    },
+    {
+      "id": "S0773",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0774",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0775",
+      "grade": 12,
+      "robotics_interest": true,
+      "commute": "car"
+    },
+    {
+      "id": "S0776",
+      "grade": 12,
+      "robotics_interest": true,
+      "commute": "car"
+    },
+    {
+      "id": "S0777",
+      "grade": 12,
+      "robotics_interest": true,
+      "commute": "bus"
+    },
+    {
+      "id": "S0778",
+      "grade": 12,
+      "robotics_interest": true,
+      "commute": "car"
+    },
+    {
+      "id": "S0779",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0780",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0781",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0782",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0783",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0784",
+      "grade": 12,
+      "robotics_interest": true,
+      "commute": "walk"
+    },
+    {
+      "id": "S0785",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0786",
+      "grade": 12,
+      "robotics_interest": true,
+      "commute": "walk"
+    },
+    {
+      "id": "S0787",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0788",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0789",
+      "grade": 12,
+      "robotics_interest": true,
+      "commute": "car"
+    },
+    {
+      "id": "S0790",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0791",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0792",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0793",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0794",
+      "grade": 12,
+      "robotics_interest": true,
+      "commute": "bus"
+    },
+    {
+      "id": "S0795",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0796",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0797",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0798",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0799",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0800",
+      "grade": 12,
+      "robotics_interest": true,
+      "commute": "car"
+    },
+    {
+      "id": "S0801",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0802",
+      "grade": 12,
+      "robotics_interest": true,
+      "commute": "car"
+    },
+    {
+      "id": "S0803",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0804",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0805",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0806",
+      "grade": 12,
+      "robotics_interest": true,
+      "commute": "car"
+    },
+    {
+      "id": "S0807",
+      "grade": 12,
+      "robotics_interest": true,
+      "commute": "walk"
+    },
+    {
+      "id": "S0808",
+      "grade": 12,
+      "robotics_interest": true,
+      "commute": "car"
+    },
+    {
+      "id": "S0809",
+      "grade": 12,
+      "robotics_interest": true,
+      "commute": "walk"
+    },
+    {
+      "id": "S0810",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0811",
+      "grade": 12,
+      "robotics_interest": true,
+      "commute": "walk"
+    },
+    {
+      "id": "S0812",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0813",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0814",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0815",
+      "grade": 12,
+      "robotics_interest": true,
+      "commute": "car"
+    },
+    {
+      "id": "S0816",
+      "grade": 12,
+      "robotics_interest": true,
+      "commute": "bus"
+    },
+    {
+      "id": "S0817",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0818",
+      "grade": 12,
+      "robotics_interest": true,
+      "commute": "walk"
+    },
+    {
+      "id": "S0819",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0820",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0821",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0822",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0823",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0824",
+      "grade": 12,
+      "robotics_interest": true,
+      "commute": "car"
+    },
+    {
+      "id": "S0825",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0826",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0827",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0828",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0829",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0830",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0831",
+      "grade": 12,
+      "robotics_interest": true,
+      "commute": "car"
+    },
+    {
+      "id": "S0832",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0833",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0834",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0835",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0836",
+      "grade": 12,
+      "robotics_interest": true,
+      "commute": "bus"
+    },
+    {
+      "id": "S0837",
+      "grade": 12,
+      "robotics_interest": true,
+      "commute": "car"
+    },
+    {
+      "id": "S0838",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0839",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0840",
+      "grade": 12,
+      "robotics_interest": true,
+      "commute": "car"
+    },
+    {
+      "id": "S0841",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0842",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0843",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0844",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0845",
+      "grade": 12,
+      "robotics_interest": true,
+      "commute": "car"
+    },
+    {
+      "id": "S0846",
+      "grade": 12,
+      "robotics_interest": true,
+      "commute": "bus"
+    },
+    {
+      "id": "S0847",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0848",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0849",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0850",
+      "grade": 12,
+      "robotics_interest": true,
+      "commute": "bus"
+    },
+    {
+      "id": "S0851",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0852",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0853",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0854",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0855",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0856",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0857",
+      "grade": 12,
+      "robotics_interest": true,
+      "commute": "walk"
+    },
+    {
+      "id": "S0858",
+      "grade": 12,
+      "robotics_interest": true,
+      "commute": "car"
+    },
+    {
+      "id": "S0859",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0860",
+      "grade": 12,
+      "robotics_interest": true,
+      "commute": "walk"
+    },
+    {
+      "id": "S0861",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0862",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0863",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0864",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0865",
+      "grade": 12,
+      "robotics_interest": true,
+      "commute": "car"
+    },
+    {
+      "id": "S0866",
+      "grade": 12,
+      "robotics_interest": true,
+      "commute": "car"
+    },
+    {
+      "id": "S0867",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0868",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0869",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0870",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0871",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0872",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0873",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0874",
+      "grade": 12,
+      "robotics_interest": true,
+      "commute": "bus"
+    },
+    {
+      "id": "S0875",
+      "grade": 12,
+      "robotics_interest": true,
+      "commute": "bus"
+    },
+    {
+      "id": "S0876",
+      "grade": 12,
+      "robotics_interest": true,
+      "commute": "bus"
+    },
+    {
+      "id": "S0877",
+      "grade": 12,
+      "robotics_interest": true,
+      "commute": "car"
+    },
+    {
+      "id": "S0878",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0879",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0880",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0881",
+      "grade": 12,
+      "robotics_interest": true,
+      "commute": "car"
+    },
+    {
+      "id": "S0882",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0883",
+      "grade": 12,
+      "robotics_interest": true,
+      "commute": "bus"
+    },
+    {
+      "id": "S0884",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0885",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0886",
+      "grade": 12,
+      "robotics_interest": true,
+      "commute": "car"
+    },
+    {
+      "id": "S0887",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0888",
+      "grade": 12,
+      "robotics_interest": true,
+      "commute": "walk"
+    },
+    {
+      "id": "S0889",
+      "grade": 12,
+      "robotics_interest": true,
+      "commute": "bus"
+    },
+    {
+      "id": "S0890",
+      "grade": 12,
+      "robotics_interest": true,
+      "commute": "car"
+    },
+    {
+      "id": "S0891",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0892",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0893",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0894",
+      "grade": 12,
+      "robotics_interest": true,
+      "commute": "bus"
+    },
+    {
+      "id": "S0895",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0896",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0897",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0898",
+      "grade": 12,
+      "robotics_interest": true,
+      "commute": "car"
+    },
+    {
+      "id": "S0899",
+      "grade": 12,
+      "robotics_interest": true,
+      "commute": "walk"
+    },
+    {
+      "id": "S0900",
+      "grade": 12,
+      "robotics_interest": true,
+      "commute": "bus"
+    },
+    {
+      "id": "S0901",
+      "grade": 12,
+      "robotics_interest": true,
+      "commute": "car"
+    },
+    {
+      "id": "S0902",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0903",
+      "grade": 12,
+      "robotics_interest": true,
+      "commute": "bus"
+    },
+    {
+      "id": "S0904",
+      "grade": 12,
+      "robotics_interest": true,
+      "commute": "car"
+    },
+    {
+      "id": "S0905",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0906",
+      "grade": 12,
+      "robotics_interest": true,
+      "commute": "bus"
+    },
+    {
+      "id": "S0907",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0908",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0909",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0910",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0911",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0912",
+      "grade": 12,
+      "robotics_interest": true,
+      "commute": "car"
+    },
+    {
+      "id": "S0913",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0914",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0915",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0916",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0917",
+      "grade": 12,
+      "robotics_interest": true,
+      "commute": "bus"
+    },
+    {
+      "id": "S0918",
+      "grade": 12,
+      "robotics_interest": true,
+      "commute": "car"
+    },
+    {
+      "id": "S0919",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0920",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0921",
+      "grade": 12,
+      "robotics_interest": true,
+      "commute": "car"
+    },
+    {
+      "id": "S0922",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0923",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0924",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0925",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0926",
+      "grade": 12,
+      "robotics_interest": true,
+      "commute": "bus"
+    },
+    {
+      "id": "S0927",
+      "grade": 12,
+      "robotics_interest": true,
+      "commute": "car"
+    },
+    {
+      "id": "S0928",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0929",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0930",
+      "grade": 12,
+      "robotics_interest": true,
+      "commute": "car"
+    },
+    {
+      "id": "S0931",
+      "grade": 12,
+      "robotics_interest": true,
+      "commute": "bus"
+    },
+    {
+      "id": "S0932",
+      "grade": 12,
+      "robotics_interest": true,
+      "commute": "bus"
+    },
+    {
+      "id": "S0933",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0934",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0935",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0936",
+      "grade": 12,
+      "robotics_interest": true,
+      "commute": "car"
+    },
+    {
+      "id": "S0937",
+      "grade": 12,
+      "robotics_interest": true,
+      "commute": "car"
+    },
+    {
+      "id": "S0938",
+      "grade": 12,
+      "robotics_interest": true,
+      "commute": "bus"
+    },
+    {
+      "id": "S0939",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0940",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0941",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0942",
+      "grade": 12,
+      "robotics_interest": true,
+      "commute": "car"
+    },
+    {
+      "id": "S0943",
+      "grade": 12,
+      "robotics_interest": true,
+      "commute": "car"
+    },
+    {
+      "id": "S0944",
+      "grade": 12,
+      "robotics_interest": true,
+      "commute": "car"
+    },
+    {
+      "id": "S0945",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0946",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0947",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0948",
+      "grade": 12,
+      "robotics_interest": true,
+      "commute": "car"
+    },
+    {
+      "id": "S0949",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0950",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0951",
+      "grade": 12,
+      "robotics_interest": true,
+      "commute": "bus"
+    },
+    {
+      "id": "S0952",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0953",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0954",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0955",
+      "grade": 12,
+      "robotics_interest": true,
+      "commute": "walk"
+    },
+    {
+      "id": "S0956",
+      "grade": 12,
+      "robotics_interest": true,
+      "commute": "walk"
+    },
+    {
+      "id": "S0957",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0958",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0959",
+      "grade": 12,
+      "robotics_interest": true,
+      "commute": "car"
+    },
+    {
+      "id": "S0960",
+      "grade": 12,
+      "robotics_interest": true,
+      "commute": "bus"
+    },
+    {
+      "id": "S0961",
+      "grade": 12,
+      "robotics_interest": true,
+      "commute": "car"
+    },
+    {
+      "id": "S0962",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0963",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0964",
+      "grade": 12,
+      "robotics_interest": true,
+      "commute": "walk"
+    },
+    {
+      "id": "S0965",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0966",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0967",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0968",
+      "grade": 12,
+      "robotics_interest": true,
+      "commute": "car"
+    },
+    {
+      "id": "S0969",
+      "grade": 12,
+      "robotics_interest": true,
+      "commute": "car"
+    },
+    {
+      "id": "S0970",
+      "grade": 12,
+      "robotics_interest": true,
+      "commute": "walk"
+    },
+    {
+      "id": "S0971",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0972",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0973",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0974",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0975",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0976",
+      "grade": 12,
+      "robotics_interest": true,
+      "commute": "bus"
+    },
+    {
+      "id": "S0977",
+      "grade": 12,
+      "robotics_interest": true,
+      "commute": "walk"
+    },
+    {
+      "id": "S0978",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0979",
+      "grade": 12,
+      "robotics_interest": true,
+      "commute": "bus"
+    },
+    {
+      "id": "S0980",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0981",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0982",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0983",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0984",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0985",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0986",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0987",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0988",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0989",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0990",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0991",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "bus"
+    },
+    {
+      "id": "S0992",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0993",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0994",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0995",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0996",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S0997",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "walk"
+    },
+    {
+      "id": "S0998",
+      "grade": 12,
+      "robotics_interest": true,
+      "commute": "car"
+    },
+    {
+      "id": "S0999",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "car"
+    },
+    {
+      "id": "S1000",
+      "grade": 12,
+      "robotics_interest": false,
+      "commute": "car"
+    }
+  ]
+}

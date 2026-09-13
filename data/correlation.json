@@ -1,0 +1,403 @@
+{
+  "meta": {
+    "name": "Northbay Soft-Serve & Beach Safety (fictional)",
+    "n": 56,
+    "seed": 99,
+    "third_variable": "temperature (and related crowding)",
+    "caution": "Association across all days is not evidence that ice cream causes incidents."
+  },
+  "days": [
+    {
+      "day": 1,
+      "temp_c": 14,
+      "temp_band": "cool",
+      "ice_cream_scoops": 36,
+      "safety_incidents": 3
+    },
+    {
+      "day": 2,
+      "temp_c": 14,
+      "temp_band": "cool",
+      "ice_cream_scoops": 41,
+      "safety_incidents": 3
+    },
+    {
+      "day": 3,
+      "temp_c": 14,
+      "temp_band": "cool",
+      "ice_cream_scoops": 31,
+      "safety_incidents": 3
+    },
+    {
+      "day": 4,
+      "temp_c": 14,
+      "temp_band": "cool",
+      "ice_cream_scoops": 31,
+      "safety_incidents": 1
+    },
+    {
+      "day": 5,
+      "temp_c": 15,
+      "temp_band": "cool",
+      "ice_cream_scoops": 42,
+      "safety_incidents": 3
+    },
+    {
+      "day": 6,
+      "temp_c": 15,
+      "temp_band": "cool",
+      "ice_cream_scoops": 42,
+      "safety_incidents": 1
+    },
+    {
+      "day": 7,
+      "temp_c": 15,
+      "temp_band": "cool",
+      "ice_cream_scoops": 41,
+      "safety_incidents": 3
+    },
+    {
+      "day": 8,
+      "temp_c": 15,
+      "temp_band": "cool",
+      "ice_cream_scoops": 40,
+      "safety_incidents": 1
+    },
+    {
+      "day": 9,
+      "temp_c": 16,
+      "temp_band": "cool",
+      "ice_cream_scoops": 47,
+      "safety_incidents": 4
+    },
+    {
+      "day": 10,
+      "temp_c": 16,
+      "temp_band": "cool",
+      "ice_cream_scoops": 48,
+      "safety_incidents": 2
+    },
+    {
+      "day": 11,
+      "temp_c": 16,
+      "temp_band": "cool",
+      "ice_cream_scoops": 49,
+      "safety_incidents": 4
+    },
+    {
+      "day": 12,
+      "temp_c": 16,
+      "temp_band": "cool",
+      "ice_cream_scoops": 46,
+      "safety_incidents": 4
+    },
+    {
+      "day": 13,
+      "temp_c": 17,
+      "temp_band": "cool",
+      "ice_cream_scoops": 60,
+      "safety_incidents": 3
+    },
+    {
+      "day": 14,
+      "temp_c": 17,
+      "temp_band": "cool",
+      "ice_cream_scoops": 48,
+      "safety_incidents": 5
+    },
+    {
+      "day": 15,
+      "temp_c": 17,
+      "temp_band": "cool",
+      "ice_cream_scoops": 47,
+      "safety_incidents": 3
+    },
+    {
+      "day": 16,
+      "temp_c": 17,
+      "temp_band": "cool",
+      "ice_cream_scoops": 55,
+      "safety_incidents": 3
+    },
+    {
+      "day": 17,
+      "temp_c": 20,
+      "temp_band": "mild",
+      "ice_cream_scoops": 86,
+      "safety_incidents": 5
+    },
+    {
+      "day": 18,
+      "temp_c": 20,
+      "temp_band": "mild",
+      "ice_cream_scoops": 93,
+      "safety_incidents": 6
+    },
+    {
+      "day": 19,
+      "temp_c": 20,
+      "temp_band": "mild",
+      "ice_cream_scoops": 97,
+      "safety_incidents": 5
+    },
+    {
+      "day": 20,
+      "temp_c": 20,
+      "temp_band": "mild",
+      "ice_cream_scoops": 96,
+      "safety_incidents": 6
+    },
+    {
+      "day": 21,
+      "temp_c": 21,
+      "temp_band": "mild",
+      "ice_cream_scoops": 96,
+      "safety_incidents": 7
+    },
+    {
+      "day": 22,
+      "temp_c": 21,
+      "temp_band": "mild",
+      "ice_cream_scoops": 99,
+      "safety_incidents": 6
+    },
+    {
+      "day": 23,
+      "temp_c": 21,
+      "temp_band": "mild",
+      "ice_cream_scoops": 96,
+      "safety_incidents": 7
+    },
+    {
+      "day": 24,
+      "temp_c": 21,
+      "temp_band": "mild",
+      "ice_cream_scoops": 93,
+      "safety_incidents": 5
+    },
+    {
+      "day": 25,
+      "temp_c": 22,
+      "temp_band": "mild",
+      "ice_cream_scoops": 89,
+      "safety_incidents": 7
+    },
+    {
+      "day": 26,
+      "temp_c": 22,
+      "temp_band": "mild",
+      "ice_cream_scoops": 107,
+      "safety_incidents": 7
+    },
+    {
+      "day": 27,
+      "temp_c": 22,
+      "temp_band": "mild",
+      "ice_cream_scoops": 94,
+      "safety_incidents": 7
+    },
+    {
+      "day": 28,
+      "temp_c": 22,
+      "temp_band": "mild",
+      "ice_cream_scoops": 104,
+      "safety_incidents": 7
+    },
+    {
+      "day": 29,
+      "temp_c": 23,
+      "temp_band": "mild",
+      "ice_cream_scoops": 106,
+      "safety_incidents": 6
+    },
+    {
+      "day": 30,
+      "temp_c": 23,
+      "temp_band": "mild",
+      "ice_cream_scoops": 106,
+      "safety_incidents": 8
+    },
+    {
+      "day": 31,
+      "temp_c": 23,
+      "temp_band": "mild",
+      "ice_cream_scoops": 107,
+      "safety_incidents": 6
+    },
+    {
+      "day": 32,
+      "temp_c": 23,
+      "temp_band": "mild",
+      "ice_cream_scoops": 106,
+      "safety_incidents": 6
+    },
+    {
+      "day": 33,
+      "temp_c": 24,
+      "temp_band": "mild",
+      "ice_cream_scoops": 102,
+      "safety_incidents": 8
+    },
+    {
+      "day": 34,
+      "temp_c": 24,
+      "temp_band": "mild",
+      "ice_cream_scoops": 104,
+      "safety_incidents": 7
+    },
+    {
+      "day": 35,
+      "temp_c": 24,
+      "temp_band": "mild",
+      "ice_cream_scoops": 112,
+      "safety_incidents": 6
+    },
+    {
+      "day": 36,
+      "temp_c": 24,
+      "temp_band": "mild",
+      "ice_cream_scoops": 111,
+      "safety_incidents": 6
+    },
+    {
+      "day": 37,
+      "temp_c": 28,
+      "temp_band": "hot",
+      "ice_cream_scoops": 161,
+      "safety_incidents": 12
+    },
+    {
+      "day": 38,
+      "temp_c": 28,
+      "temp_band": "hot",
+      "ice_cream_scoops": 164,
+      "safety_incidents": 11
+    },
+    {
+      "day": 39,
+      "temp_c": 28,
+      "temp_band": "hot",
+      "ice_cream_scoops": 169,
+      "safety_incidents": 13
+    },
+    {
+      "day": 40,
+      "temp_c": 28,
+      "temp_band": "hot",
+      "ice_cream_scoops": 154,
+      "safety_incidents": 12
+    },
+    {
+      "day": 41,
+      "temp_c": 29,
+      "temp_band": "hot",
+      "ice_cream_scoops": 169,
+      "safety_incidents": 14
+    },
+    {
+      "day": 42,
+      "temp_c": 29,
+      "temp_band": "hot",
+      "ice_cream_scoops": 157,
+      "safety_incidents": 11
+    },
+    {
+      "day": 43,
+      "temp_c": 29,
+      "temp_band": "hot",
+      "ice_cream_scoops": 162,
+      "safety_incidents": 13
+    },
+    {
+      "day": 44,
+      "temp_c": 29,
+      "temp_band": "hot",
+      "ice_cream_scoops": 164,
+      "safety_incidents": 14
+    },
+    {
+      "day": 45,
+      "temp_c": 30,
+      "temp_band": "hot",
+      "ice_cream_scoops": 166,
+      "safety_incidents": 13
+    },
+    {
+      "day": 46,
+      "temp_c": 30,
+      "temp_band": "hot",
+      "ice_cream_scoops": 160,
+      "safety_incidents": 11
+    },
+    {
+      "day": 47,
+      "temp_c": 30,
+      "temp_band": "hot",
+      "ice_cream_scoops": 174,
+      "safety_incidents": 12
+    },
+    {
+      "day": 48,
+      "temp_c": 30,
+      "temp_band": "hot",
+      "ice_cream_scoops": 172,
+      "safety_incidents": 14
+    },
+    {
+      "day": 49,
+      "temp_c": 31,
+      "temp_band": "hot",
+      "ice_cream_scoops": 176,
+      "safety_incidents": 14
+    },
+    {
+      "day": 50,
+      "temp_c": 31,
+      "temp_band": "hot",
+      "ice_cream_scoops": 179,
+      "safety_incidents": 13
+    },
+    {
+      "day": 51,
+      "temp_c": 31,
+      "temp_band": "hot",
+      "ice_cream_scoops": 164,
+      "safety_incidents": 14
+    },
+    {
+      "day": 52,
+      "temp_c": 31,
+      "temp_band": "hot",
+      "ice_cream_scoops": 174,
+      "safety_incidents": 14
+    },
+    {
+      "day": 53,
+      "temp_c": 32,
+      "temp_band": "hot",
+      "ice_cream_scoops": 171,
+      "safety_incidents": 15
+    },
+    {
+      "day": 54,
+      "temp_c": 32,
+      "temp_band": "hot",
+      "ice_cream_scoops": 173,
+      "safety_incidents": 12
+    },
+    {
+      "day": 55,
+      "temp_c": 32,
+      "temp_band": "hot",
+      "ice_cream_scoops": 177,
+      "safety_incidents": 13
+    },
+    {
+      "day": 56,
+      "temp_c": 32,
+      "temp_band": "hot",
+      "ice_cream_scoops": 175,
+      "safety_incidents": 13
+    }
+  ]
+}

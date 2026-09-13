@@ -1,0 +1,139 @@
+{
+  "when": "2026-09-13T21:18:43.872Z",
+  "passed": 33,
+  "failed": 0,
+  "results": [
+    {
+      "name": "axisDramaRatio valid for zoom and full",
+      "ok": true
+    },
+    {
+      "name": "zoomed axis has higher data-fill ratio",
+      "ok": true
+    },
+    {
+      "name": "sameSeries true for identical",
+      "ok": true
+    },
+    {
+      "name": "sameSeries false when shifted",
+      "ok": true
+    },
+    {
+      "name": "evaluateGraphClaim accepts identical_numbers",
+      "ok": true
+    },
+    {
+      "name": "evaluateGraphClaim rejects dramatic_real",
+      "ok": true
+    },
+    {
+      "name": "pearson perfect positive",
+      "ok": true
+    },
+    {
+      "name": "pearson perfect negative",
+      "ok": true
+    },
+    {
+      "name": "pearson NaN for n<2",
+      "ok": true
+    },
+    {
+      "name": "correlation dataset loaded",
+      "ok": true
+    },
+    {
+      "name": "overall r strongly positive",
+      "ok": true
+    },
+    {
+      "name": "stratified |r| not stronger than overall by much",
+      "ok": true
+    },
+    {
+      "name": "third-variable conclusion correct",
+      "ok": true
+    },
+    {
+      "name": "causes conclusion incorrect",
+      "ok": true
+    },
+    {
+      "name": "prevents conclusion incorrect",
+      "ok": true
+    },
+    {
+      "name": "identical-band conclusion incorrect",
+      "ok": true
+    },
+    {
+      "name": "population n=1000",
+      "ok": true
+    },
+    {
+      "name": "population seed documented",
+      "ok": true
+    },
+    {
+      "name": "population robotics % in expected band",
+      "ok": true
+    },
+    {
+      "name": "biased sample size honored",
+      "ok": true
+    },
+    {
+      "name": "roster sample size honored",
+      "ok": true
+    },
+    {
+      "name": "biased sample interest strongly elevated",
+      "ok": true
+    },
+    {
+      "name": "roster closer to population than biased",
+      "ok": true
+    },
+    {
+      "name": "biased error exceeds roster error",
+      "ok": true
+    },
+    {
+      "name": "larger biased still off flag true",
+      "ok": true
+    },
+    {
+      "name": "larger biased sample still elevated",
+      "ok": true
+    },
+    {
+      "name": "graph series 8 weeks",
+      "ok": true
+    },
+    {
+      "name": "graph visits match authored values",
+      "ok": true
+    },
+    {
+      "name": "headline requires ≥2 tags",
+      "ok": true
+    },
+    {
+      "name": "headline builds with 2 tags",
+      "ok": true
+    },
+    {
+      "name": "headline with 3 tags",
+      "ok": true
+    },
+    {
+      "name": "dictionary lists ≥3 datasets",
+      "ok": true
+    },
+    {
+      "name": "each dataset has fields+provenance",
+      "ok": true
+    }
+  ]
+}

@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Data Detective: Can You Trust This Claim? Interactive data-literacy lab for about age 15 — graphs, sampling, and correlation.">
+  <meta name="color-scheme" content="dark light">
+  <title>Data Detective — Can You Trust This Claim?</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230f766e'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-size='32' fill='white' font-family='sans-serif'%3ED%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <h1>Data Detective</h1>
+    <p class="tagline">Case file: Can You Trust This Claim? Interrogate charts, samples, and correlations before you believe the headline.</p>
+    <div class="header-meta" aria-label="Lesson info">
+      <span class="badge">About age 15</span>
+      <span class="badge">15–25 minute session</span>
+      <span class="badge">No login · Offline OK</span>
+      <span class="badge">Ref TSK-5DV55M47</span>
+    </div>
+  </header>
+
+  <div class="layout">
+    <nav class="nav-panel" aria-label="Lesson navigation">
+      <h2>Case desk</h2>
+      <ul class="nav-list">
+        <li><button type="button" class="nav-btn" data-panel="welcome" aria-current="page">Briefing<span class="status" id="st-welcome">Start here</span></button></li>
+        <li><button type="button" class="nav-btn" data-panel="graph">1 · Graph Framing<span class="status" id="st-graph">Not started</span></button></li>
+        <li><button type="button" class="nav-btn" data-panel="sample">2 · Sampling Probe<span class="status" id="st-sample">Not started</span></button></li>
+        <li><button type="button" class="nav-btn" data-panel="corr">3 · Correlation Challenge<span class="status" id="st-corr">Not started</span></button></li>
+        <li><button type="button" class="nav-btn" data-panel="summary">Case Summary<span class="status" id="st-summary">Locked</span></button></li>
+      </ul>
+      <div class="progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="3" aria-valuenow="0" aria-label="Activities completed" id="progressBar"><span id="progressFill"></span></div>
+      <p class="progress-label" id="progressLabel">0 of 3 activities complete</p>
+      <div class="btn-row">
+        <button type="button" class="secondary" id="btnResetAll">Reset all progress</button>
+      </div>
+    </nav>
+
+    <main id="main">
+      <!-- WELCOME -->
+      <section id="panel-welcome" class="panel active" aria-labelledby="welcome-title">
+        <h2 id="welcome-title">Detective briefing</h2>
+        <p class="lead">Numbers can be accurate and still mislead. Your job is to check <strong>how a chart is framed</strong>, <strong>who was sampled</strong>, and <strong>whether a link is causal</strong> — then record evidence in your notebook.</p>
+        <div class="def">
+          <strong>Appearance ≠ data change</strong> — stretching or truncating a vertical axis can make the same series look dramatic or calm.<br>
+          <strong>Sample ≠ population</strong> — a large but biased sample can still miss the truth.<br>
+          <strong>Correlation ≠ causation</strong> — two variables can move together because of a third factor.
+        </div>
+        <div class="callout">
+          <h3>Mission plan</h3>
+          <ol class="checklist">
+            <li>Graph Framing — two views of the same Rivertown library visits; manipulate the y-axis.</li>
+            <li>Sampling Probe — robotics-fair vs roster sample from Summit High (synthetic).</li>
+            <li>Correlation Challenge — Northbay ice cream vs beach incidents; stratify by temperature; craft a flawed headline.</li>
+          </ol>
+          <p>All datasets are <strong>fictional and synthetic</strong>. Hints and unlimited retries are available. Nothing is sent to a server.</p>
+        </div>
+        <div class="btn-row">
+          <button type="button" id="btnStartGraph">Start Graph Framing</button>
+          <button type="button" class="secondary" id="btnHowKeys">Keyboard &amp; a11y tips</button>
+          <button type="button" class="ghost" id="btnDataDict">Open data dictionary note</button>
+        </div>
+        <div class="feedback" id="welcomeKeys" hidden role="status">
+          <p>Tab moves focus. Enter/Space activates buttons. Every chart has a matching data table. Colour is never the only signal — labels and numbers travel with marks. Prefer reduced motion? Your OS setting is respected.</p>
+        </div>
+        <div class="feedback" id="welcomeDict" hidden role="status">
+          <p>Provenance lives in <code>data/dictionary.json</code> plus the JSON files under <code>data/</code>. Population seed = 42; correlation seed = 99. See EDUCATOR_GUIDE.md for classroom framing.</p>
+        </div>
+
+        <div class="notebook-mobile card" style="margin-top:1rem">
+          <h3>Evidence notebook</h3>
+          <div class="notebook-body" id="notebookMobile" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <!-- GRAPH -->
+      <section id="panel-graph" class="panel" aria-labelledby="graph-title" hidden>
+        <h2 id="graph-title">1 · Graph Framing</h2>
+        <p class="lead">Pagebridge Branch (Rivertown, fictional) published weekly visit counts. Two posters used the <em>same numbers</em> with different vertical scales. Your move: adjust the axis, compare appearance, then decide what actually changed.</p>
+
+        <div class="card-grid two">
+          <div class="card">
+            <h3>Axis controls</h3>
+            <div class="controls">
+              <div class="field">
+                <label for="yMin">Vertical axis minimum</label>
+                <input type="range" id="yMin" min="0" max="150" value="140" step="1">
+                <span class="hint" id="yMinLabel">ymin = 140</span>
+              </div>
+              <div class="field">
+                <label for="yMax">Vertical axis maximum</label>
+                <input type="range" id="yMax" min="160" max="220" value="160" step="1">
+                <span class="hint" id="yMaxLabel">ymax = 160</span>
+              </div>
+              <div class="field">
+                <label for="axisPreset">Quick presets</label>
+                <select id="axisPreset">
+                  <option value="zoom">Zoomed (140–160) — dramatic look</option>
+                  <option value="full">Full context (0–200) — calm look</option>
+                  <option value="custom">Custom (use sliders)</option>
+                </select>
+              </div>
+            </div>
+            <div class="btn-row">
+              <button type="button" class="secondary" id="graphHint">Hint</button>
+              <button type="button" class="secondary" id="graphReset">Reset axis</button>
+            </div>
+            <div class="feedback" id="graphHintBox" hidden role="status"></div>
+          </div>
+          <div class="card">
+            <h3>What is true?</h3>
+            <p>After comparing both views (use presets), choose the best statement:</p>
+            <div class="choice-list" role="radiogroup" aria-label="Graph claim">
+              <label class="choice"><input type="radio" name="graphClaim" value="dramatic_real"> The zoomed chart proves visits truly soared — the calm chart is hiding a crisis.</label>
+              <label class="choice"><input type="radio" name="graphClaim" value="identical_numbers"> Both charts show identical visit counts; only the vertical scale changed the appearance.</label>
+              <label class="choice"><input type="radio" name="graphClaim" value="different_data"> The two posters must use different weekly datasets.</label>
+            </div>
+            <div class="field">
+              <label for="graphContext">Explain the context in one or two sentences</label>
+              <textarea id="graphContext" rows="3" maxlength="400" placeholder="e.g. Truncating the axis magnifies a modest rise from 142 to 158…"></textarea>
+            </div>
+            <div class="btn-row">
+              <button type="button" id="graphCheck">Check reasoning</button>
+              <button type="button" class="ghost" id="graphRetry">Retry</button>
+            </div>
+            <div class="feedback" id="graphFeedback" hidden role="status"></div>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:1rem">
+          <h3>Same data, two frames</h3>
+          <div class="chart-compare">
+            <div>
+              <p><strong>Live view</strong> (your axis)</p>
+              <div class="chart-frame" id="chartLive" aria-hidden="false">
+                <span class="y-label">Visits</span>
+                <div class="chart-bars" id="barsLive"></div>
+                <div class="axis-meta"><span id="liveYMin">0</span><span id="liveYMax">200</span></div>
+              </div>
+            </div>
+            <div>
+              <p><strong>Reference view</strong> (0–200)</p>
+              <div class="chart-frame" id="chartRef">
+                <span class="y-label">Visits</span>
+                <div class="chart-bars" id="barsRef"></div>
+                <div class="axis-meta"><span>0</span><span>200</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="chart-wrap" style="margin-top:1rem; overflow-x:auto">
+            <table class="data-table" id="graphTable">
+              <caption>Pagebridge weekly visits (identical in both views)</caption>
+              <thead><tr><th>Week</th><th>Visits</th></tr></thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="btn-row">
+          <button type="button" id="graphComplete" disabled>Mark Graph Framing complete</button>
+          <button type="button" class="secondary" id="graphNext" disabled>Next: Sampling Probe</button>
+        </div>
+      </section>
+
+      <!-- SAMPLE -->
+      <section id="panel-sample" class="panel" aria-labelledby="sample-title" hidden>
+        <h2 id="sample-title">2 · Sampling Probe</h2>
+        <p class="lead">Summit High (fictional) wants to know: <em>What percent of students are interested in robotics?</em> The true synthetic population rate is documented. Compare a <strong>robotics-fair (biased)</strong> sample with a <strong>roster (less biased)</strong> sample — and test whether a larger biased sample fixes the problem.</p>
+
+        <div class="card-grid two">
+          <div class="card">
+            <h3>Draw samples</h3>
+            <div class="controls">
+              <div class="field">
+                <label for="biasedN">Biased sample size (robotics fair)</label>
+                <input type="number" id="biasedN" min="20" max="400" value="200" step="10">
+                <span class="hint">Venue over-represents interested students.</span>
+              </div>
+              <div class="field">
+                <label for="randomN">Less-biased sample size (class roster)</label>
+                <input type="number" id="randomN" min="20" max="400" value="80" step="10">
+                <span class="hint">Closer to simple random from the roster.</span>
+              </div>
+            </div>
+            <div class="btn-row">
+              <button type="button" id="sampleRun">Draw &amp; compare</button>
+              <button type="button" class="secondary" id="sampleHint">Hint</button>
+              <button type="button" class="secondary" id="sampleReset">Reset lab</button>
+            </div>
+            <div class="feedback" id="sampleHintBox" hidden role="status"></div>
+          </div>
+          <div class="card">
+            <h3>Population reference</h3>
+            <div class="stat-pills" id="popPills" aria-live="polite">
+              <span class="pill">N = —</span>
+              <span class="pill">Robotics interest = —%</span>
+            </div>
+            <p class="lead" style="margin:0">By-grade interest differs on purpose — so a fair-booth sample is systematically skewed.</p>
+            <div style="overflow-x:auto; margin-top:.75rem">
+              <table class="data-table" id="popGradeTable">
+                <caption>Population by grade</caption>
+                <thead><tr><th>Grade</th><th>n</th><th>Interest %</th></tr></thead>
+                <tbody></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:1rem">
+          <h3>Sample comparison</h3>
+          <div class="stat-pills" id="samplePills" aria-live="polite"></div>
+          <div style="overflow-x:auto">
+            <table class="data-table" id="sampleTable">
+              <caption>Composition and summaries</caption>
+              <thead>
+                <tr><th>Source</th><th>n</th><th>Interest %</th><th>|Error| vs pop</th><th>Grade mix note</th></tr>
+              </thead>
+              <tbody>
+                <tr><td colspan="5">Run a comparison to fill this table.</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="field" style="margin-top:1rem">
+            <label for="sampleExplain">Why might a larger biased sample still miss the population rate?</label>
+            <textarea id="sampleExplain" rows="3" maxlength="400" placeholder="Because the sampling mechanism keeps over-including…"></textarea>
+          </div>
+          <div class="choice-list" role="radiogroup" aria-label="Sampling takeaway">
+            <label class="choice"><input type="radio" name="sampleClaim" value="size_fixes"> Once n ≥ 200, bias disappears automatically.</label>
+            <label class="choice"><input type="radio" name="sampleClaim" value="method_matters"> Sampling method can dominate size; a big biased sample need not fix bias.</label>
+            <label class="choice"><input type="radio" name="sampleClaim" value="fair_always"> The robotics-fair sample is already representative of all students.</label>
+          </div>
+          <div class="btn-row">
+            <button type="button" id="sampleCheck">Check reasoning</button>
+            <button type="button" class="ghost" id="sampleRetry">Retry</button>
+          </div>
+          <div class="feedback" id="sampleFeedback" hidden role="status"></div>
+        </div>
+
+        <div class="btn-row">
+          <button type="button" id="sampleComplete" disabled>Mark Sampling Probe complete</button>
+          <button type="button" class="secondary" id="sampleNext" disabled>Next: Correlation Challenge</button>
+        </div>
+      </section>
+
+      <!-- CORRELATION -->
+      <section id="panel-corr" class="panel" aria-labelledby="corr-title" hidden>
+        <h2 id="corr-title">3 · Correlation Challenge</h2>
+        <p class="lead">Northbay Soft-Serve logged daily scoops sold next to beach safety incidents (all fictional). Across all days the two rise together. Stratify by temperature band, then choose a justified conclusion. Finish by forging a sensational headline that stacks at least two lesson issues.</p>
+
+        <div class="card-grid two">
+          <div class="card">
+            <h3>Scatter (coloured by temp band)</h3>
+            <p class="legend">
+              <span><span class="swatch cool"></span>Cool</span>
+              <span><span class="swatch mild"></span>Mild</span>
+              <span><span class="swatch hot"></span>Hot</span>
+            </p>
+            <div class="scatter" id="scatterPlot" role="img" aria-label="Scatter plot of ice cream scoops versus safety incidents, coloured by temperature band"></div>
+            <div class="stat-pills" id="corrPills" aria-live="polite"></div>
+            <div class="btn-row">
+              <button type="button" id="corrCompute">Compute overall &amp; stratified r</button>
+              <button type="button" class="secondary" id="corrHint">Hint</button>
+            </div>
+            <div class="feedback" id="corrHintBox" hidden role="status"></div>
+          </div>
+          <div class="card">
+            <h3>Stratified comparison</h3>
+            <div style="overflow-x:auto">
+              <table class="data-table" id="corrTable">
+                <caption>Pearson r and means by temperature band</caption>
+                <thead><tr><th>Group</th><th>n</th><th>r</th><th>Mean scoops</th><th>Mean incidents</th></tr></thead>
+                <tbody><tr><td colspan="5">Compute to fill.</td></tr></tbody>
+              </table>
+            </div>
+            <p class="lead" style="margin-top:.75rem">If r drops inside bands while overall r looks strong, a third variable (heat/crowding) is a plausible common driver.</p>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:1rem">
+          <h3>Justified conclusion</h3>
+          <div class="choice-list" role="radiogroup" aria-label="Correlation conclusion">
+            <label class="choice"><input type="radio" name="corrClaim" value="causes"> Ice cream sales cause beach safety incidents.</label>
+            <label class="choice"><input type="radio" name="corrClaim" value="prevents"> Buying ice cream prevents beach incidents.</label>
+            <label class="choice"><input type="radio" name="corrClaim" value="third"> A third factor (like temperature/crowding) likely helps explain both rising together.</label>
+            <label class="choice"><input type="radio" name="corrClaim" value="identical"> Within every temperature band the correlation stays as strong as overall.</label>
+          </div>
+          <div class="btn-row">
+            <button type="button" id="corrCheck">Check conclusion</button>
+            <button type="button" class="ghost" id="corrRetry">Retry</button>
+          </div>
+          <div class="feedback" id="corrFeedback" hidden role="status"></div>
+        </div>
+
+        <div class="card" style="margin-top:1rem">
+          <h3>Forge a flawed headline (≥2 issues)</h3>
+          <p>Combine tags to invent a fictional tabloid mash-up that a careful detective would challenge.</p>
+          <div class="tag-toggles" role="group" aria-label="Headline issue tags">
+            <label><input type="checkbox" value="axis" class="headlineTag"> Axis framing</label>
+            <label><input type="checkbox" value="sample" class="headlineTag"> Biased sampling</label>
+            <label><input type="checkbox" value="corr" class="headlineTag"> Correlation as cause</label>
+          </div>
+          <div class="btn-row">
+            <button type="button" id="headlineBuild">Build headline</button>
+          </div>
+          <div class="headline-box" id="headlineOut" hidden aria-live="polite"></div>
+          <div class="feedback" id="headlineFeedback" hidden role="status"></div>
+        </div>
+
+        <div class="btn-row">
+          <button type="button" id="corrComplete" disabled>Mark Correlation Challenge complete</button>
+          <button type="button" class="secondary" id="corrNext" disabled>Open Case Summary</button>
+        </div>
+      </section>
+
+      <!-- SUMMARY -->
+      <section id="panel-summary" class="panel" aria-labelledby="summary-title" hidden>
+        <h2 id="summary-title">Case summary</h2>
+        <p class="lead">You interrogated framing, sampling, and association. Keep the notebook habits: ask what the axis hides, who was invited into the sample, and what else moved with the variables.</p>
+        <div class="callout">
+          <h3>Takeaways</h3>
+          <ol class="checklist">
+            <li>Identical numbers can look like a crisis or a shrug depending on the vertical scale — always read the axis.</li>
+            <li>A larger sample does not automatically cancel selection bias.</li>
+            <li>A strong overall correlation can shrink when you stratify by a third variable.</li>
+          </ol>
+        </div>
+        <div class="card">
+          <h3>Your evidence notebook (session)</h3>
+          <div class="notebook-body" id="notebookSummary"></div>
+        </div>
+        <div class="btn-row">
+          <button type="button" class="secondary" id="btnReplay">Replay from briefing</button>
+          <button type="button" class="secondary" id="btnResetAll2">Reset all progress</button>
+        </div>
+        <p class="lead">Optional offline follow-up: find a real public chart and rewrite its caption after checking the axis and sample notes (educator-supervised).</p>
+      </section>
+    </main>
+
+    <aside class="notebook-panel" aria-label="Evidence notebook">
+      <h2>Evidence notebook</h2>
+      <div class="notebook-body" id="notebookSide" aria-live="polite"></div>
+      <p class="lead" style="font-size:.82rem;margin-top:.75rem">Saved only in this browser via localStorage. Reset clears it.</p>
+    </aside>
+  </div>
+
+  <footer class="site-footer">
+    <p>Data Detective — synthetic teaching datasets only. No tracking, ads, login, or network calls after load. Progress key: <code>data-detective-v1</code>. MIT licensed.</p>
+  </footer>
+
+  <script src="js/domain.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
