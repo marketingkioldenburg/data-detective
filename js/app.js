@@ -54,8 +54,11 @@
       const raw = localStorage.getItem(STORAGE_KEY);
       if (!raw) return;
       const parsed = JSON.parse(raw);
-      if (parsed.completed) state.completed = Object.assign(state.completed, parsed.completed);
-      if (Array.isArray(parsed.notebook)) state.notebook = parsed.notebook;
+      if (parsed.completed) {
+        for (const key of Object.keys(state.completed)) state.completed[key] = parsed.completed[key] === true;
+      }
+      if (Array.isArray(parsed.notebook)) state.notebook = parsed.notebook.filter(n =>
+        n && typeof n.stamp === 'string' && typeof n.text === 'string').slice(-40);
     } catch (_) { /* ignore */ }
   }
 
@@ -220,6 +223,10 @@
   }
 
   function checkGraph() {
+    state.graph.checked = false;
+    state.graph.contextOk = false;
+    $('graphComplete').disabled = true;
+    $('graphNext').disabled = true;
     const claim = (qs('input[name="graphClaim"]:checked') || {}).value;
     const context = ($('graphContext').value || '').trim();
     const values = visitValues();
@@ -301,6 +308,9 @@
   }
 
   function checkSample() {
+    state.sample.checked = false;
+    $('sampleComplete').disabled = true;
+    $('sampleNext').disabled = true;
     const box = $('sampleFeedback');
     if (!state.sample.ran) {
       box.hidden = false;
@@ -386,6 +396,8 @@
   }
 
   function checkCorr() {
+    state.corr.checked = false;
+    maybeUnlockCorrComplete();
     const box = $('corrFeedback');
     if (!state.corr.computed) {
       box.hidden = false;
@@ -493,6 +505,7 @@
       markComplete('graph');
     });
     $('graphNext').addEventListener('click', () => {
+      if (!state.graph.checked) return;
       if (!state.completed.graph) markComplete('graph');
       showPanel('sample');
     });
@@ -527,6 +540,7 @@
       markComplete('sample');
     });
     $('sampleNext').addEventListener('click', () => {
+      if (!state.sample.checked) return;
       if (!state.completed.sample) markComplete('sample');
       showPanel('corr');
     });
@@ -551,6 +565,7 @@
       markComplete('corr');
     });
     $('corrNext').addEventListener('click', () => {
+      if (!(state.corr.checked && state.corr.headlineOk)) return;
       if (!state.completed.corr) markComplete('corr');
       showPanel('summary');
     });
